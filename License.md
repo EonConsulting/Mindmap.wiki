@@ -1,0 +1,1 @@
+mindmaps is licensed under AGPL V3, see LICENSE for more information.
