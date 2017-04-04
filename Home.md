@@ -1,6 +1,6 @@
-### **mindmaps**
+### **MindMap**
 
-mindmaps is a prototype of an HTML5 based mind mapping application. It lets you create neat looking mind maps in the browser.
+MindMap is a mind mapping LTI component. It allows you to create detailed mind maps in the browser.
 
 ## How to use it 
 
